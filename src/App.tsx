@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { version } from "../package.json";
 import CustomersPage from "./pages/CustomersPage";
 import LanguageDropdown from "./components/LanguageDropdown";
 import SettingsPage from "./pages/SettingsPage";
@@ -79,7 +80,7 @@ export default function App() {
       <aside className="sidebar">
         <div className="brand">
           <img src="/dbrepairs-icon-v2.png" alt="" />
-          <div>DBRepairs <span>0.2.3</span></div>
+          <div>DBRepairs <span>{version}</span></div>
         </div>
         <nav>
           <button className={page === "dashboard" ? "active" : ""} onClick={() => setPage("dashboard")}>{t("nav.dashboard")}</button>
