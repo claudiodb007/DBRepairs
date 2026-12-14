@@ -3,13 +3,15 @@ import ptPT from "./locales/pt-PT.json";
 import en from "./locales/en.json";
 import es from "./locales/es.json";
 import fr from "./locales/fr.json";
+import ro from "./locales/ro.json";
 
-const dictionaries: Record<string, Record<string, string>> = { "pt-PT": ptPT, en, es, fr };
+const dictionaries: Record<string, Record<string, string>> = { "pt-PT": ptPT, en, es, fr, ro };
 export const supportedLocales = [
   { code: "pt-PT", name: "Português" },
   { code: "en", name: "English" },
   { code: "es", name: "Español" },
-  { code: "fr", name: "Français" }
+  { code: "fr", name: "Français" },
+  { code: "ro", name: "Română" }
 ];
 
 type I18nContextValue = {
