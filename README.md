@@ -64,7 +64,7 @@ Live overview with:
 ### Settings and data
 
 - Global application language.
-- Portuguese (Portugal), English, Spanish and French.
+- Portuguese (Portugal), English, Spanish, French and Romanian.
 - Company name, tax number, address, phone, email and logo.
 - Manual SQLite database backup.
 - CSV export for customers.
